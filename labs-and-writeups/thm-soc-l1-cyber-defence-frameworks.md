@@ -6,7 +6,7 @@
 
 ---
 
-## 🔺 1. *Pyramid of Pain*
+## 🔺 1. Pyramid of Pain
 Ce modèle classe les indicateurs d'attaque selon la difficulté (« douleur ») qu'éprouve un adversaire lorsqu'on bloque ou détecte cet élément :
 
 1. **Hash Values (MD5, SHA256) — *Trivial* :** Très facile à modifier pour l'attaquant (un simple bit changé modifie le hash).
